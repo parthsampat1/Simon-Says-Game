@@ -1,4 +1,4 @@
-This project is a browser-based Simon Says–style memory game built with HTML, CSS, and JavaScript. The game challenges players to remember and repeat an increasingly complex sequence of colors. Each round adds a new random color to the sequence, and the player must click the buttons in the correct order to progress.
+This project is a browser-based Saimon Says–style memory game built with HTML, CSS, and JavaScript. The game challenges players to remember and repeat an increasingly complex sequence of colors. Each round adds a new random color to the sequence, and the player must click the buttons in the correct order to progress.
 It’s a fun way to practice DOM manipulation, event handling, and array logic in JavaScript, while also reinforcing concepts like state management and game loops.
 🎮 Features
 Interactive Gameplay: Players press keys to start and click colored buttons to repeat sequences.
