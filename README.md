@@ -12,6 +12,7 @@ Game Over Handling: Displays a restart message when the player makes a mistake.
 Responsive Design: Works seamlessly in the browser with simple styling.
 
 How to Play
+
 Press any key to start the game.
 
 Watch the computer flash a random button.
